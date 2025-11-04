@@ -1,0 +1,30 @@
+# Ignore Visual Studio build files
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Ignore logs and temp
+*.log
+*.tmp
+
+# Ignore Visual Studio Code settings (optional)
+.vscode/
+
+# Ignore publish outputs
+**/publish/
+**/PublishProfiles/
+
+# Ignore packages
+**/packages/
+!**/packages/build/
+
+# Ignore environment files
+.env
+appsettings.Development.json
+
+# Ignore system files
+Thumbs.db
+Desktop.ini

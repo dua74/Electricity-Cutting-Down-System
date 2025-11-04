@@ -1,0 +1,120 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ascom\\Desktop\\WeTask\\GeneratorApiA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{65C966A7-8D64-423E-A13C-448327EA6422}|GeneratorApiA\\GeneratorApiA.csproj|c:\\users\\ascom\\desktop\\wetask\\generatorapia\\generatorapia\\endpoints\\generatorendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65C966A7-8D64-423E-A13C-448327EA6422}|GeneratorApiA\\GeneratorApiA.csproj|solutionrelative:generatorapia\\endpoints\\generatorendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65C966A7-8D64-423E-A13C-448327EA6422}|GeneratorApiA\\GeneratorApiA.csproj|c:\\users\\ascom\\desktop\\wetask\\generatorapia\\generatorapia\\models\\stagingincidenta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65C966A7-8D64-423E-A13C-448327EA6422}|GeneratorApiA\\GeneratorApiA.csproj|solutionrelative:generatorapia\\models\\stagingincidenta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65C966A7-8D64-423E-A13C-448327EA6422}|GeneratorApiA\\GeneratorApiA.csproj|c:\\users\\ascom\\desktop\\wetask\\generatorapia\\generatorapia\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65C966A7-8D64-423E-A13C-448327EA6422}|GeneratorApiA\\GeneratorApiA.csproj|solutionrelative:generatorapia\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65C966A7-8D64-423E-A13C-448327EA6422}|GeneratorApiA\\GeneratorApiA.csproj|c:\\users\\ascom\\desktop\\wetask\\generatorapia\\generatorapia\\services\\incidentgeneratorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65C966A7-8D64-423E-A13C-448327EA6422}|GeneratorApiA\\GeneratorApiA.csproj|solutionrelative:generatorapia\\services\\incidentgeneratorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GeneratorEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\GeneratorApiA\\GeneratorApiA\\Endpoints\\GeneratorEndpoints.cs",
+              "RelativeDocumentMoniker": "GeneratorApiA\\Endpoints\\GeneratorEndpoints.cs",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\GeneratorApiA\\GeneratorApiA\\Endpoints\\GeneratorEndpoints.cs",
+              "RelativeToolTip": "GeneratorApiA\\Endpoints\\GeneratorEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T11:53:37.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IncidentGeneratorService.cs",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\GeneratorApiA\\GeneratorApiA\\Services\\IncidentGeneratorService.cs",
+              "RelativeDocumentMoniker": "GeneratorApiA\\Services\\IncidentGeneratorService.cs",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\GeneratorApiA\\GeneratorApiA\\Services\\IncidentGeneratorService.cs",
+              "RelativeToolTip": "GeneratorApiA\\Services\\IncidentGeneratorService.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwCkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T11:52:59.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StagingIncidentA.cs",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\GeneratorApiA\\GeneratorApiA\\Models\\StagingIncidentA.cs",
+              "RelativeDocumentMoniker": "GeneratorApiA\\Models\\StagingIncidentA.cs",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\GeneratorApiA\\GeneratorApiA\\Models\\StagingIncidentA.cs",
+              "RelativeToolTip": "GeneratorApiA\\Models\\StagingIncidentA.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAswB8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T11:51:57.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2102332168:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\GeneratorApiA\\GeneratorApiA\\Program.cs",
+              "RelativeDocumentMoniker": "GeneratorApiA\\Program.cs",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\GeneratorApiA\\GeneratorApiA\\Program.cs",
+              "RelativeToolTip": "GeneratorApiA\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T11:29:48.774Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

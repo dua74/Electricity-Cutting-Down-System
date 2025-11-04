@@ -1,0 +1,6 @@
+@CuttingPortalApi_HostAddress = http://localhost:5285
+
+GET {{CuttingPortalApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

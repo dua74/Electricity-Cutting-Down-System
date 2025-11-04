@@ -1,0 +1,106 @@
+﻿@model IEnumerable<CuttingPortalMVC.Models.IgnoredIncidentViewModel>
+
+@{
+
+    ViewData["Title"] = "الحوادث المتجاهلة";
+
+}
+
+
+
+<h2>قائمة الحوادث المتجاهلة</h2>
+
+<hr />
+
+
+
+<a asp-controller="Home" asp-action="MasterPage" class="btn btn-secondary mb-3">العودة للصفحة الرئيسية</a>
+
+
+
+@if (TempData["SuccessMessage"] != null)
+
+{
+
+    <div class="alert alert-success">@TempData["SuccessMessage"]</div>
+
+}
+
+@if (TempData["ErrorMessage"] != null)
+
+{
+
+    <div class="alert alert-danger">@TempData["ErrorMessage"]</div>
+
+}
+
+@if (ViewBag.Error != null)
+
+{
+
+    <div class="alert alert-danger">@ViewBag.Error</div>
+
+}
+
+
+
+<table class="table table-striped table-hover">
+
+    <thead>
+
+        <tr>
+
+            <th>Key</th>
+
+            <th>تذكرة ID</th>
+
+            <th>العنصر المفقود</th>
+
+            <th>السبب</th>
+
+            <th>تاريخ الإنشاء</th>
+
+            <th>إجراء</th>
+
+        </tr>
+
+    </thead>
+
+    <tbody>
+
+        @foreach (var item in Model)
+
+        {
+
+            <tr>
+
+                <td>@item.Ignored_Incident_Key</td>
+
+                <td>@item.Incident_ID</td>
+
+                <td>@item.Network_Element_Name</td>
+
+                <td>@item.Reason</td>
+
+                <td>@item.ActualCreatetDate?.ToShortDateString()</td>
+
+                <td>
+
+                    <form asp-controller="Home" asp-action="DeleteIgnored" method="post"
+                          onsubmit="return confirm('هل أنت متأكد من مسح التذكرة رقم @item.Incident_ID؟')">
+
+                        <input type="hidden" name="key" value="@item.Ignored_Incident_Key" />
+
+                        <button type="submit" class="btn btn-danger btn-sm">حذف</button>
+
+                    </form>
+
+                </td>
+
+            </tr>
+
+        }
+
+    </tbody>
+
+</table>

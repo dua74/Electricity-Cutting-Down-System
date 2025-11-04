@@ -1,0 +1,83 @@
+﻿@model CuttingPortalMVC.Models.AddManualIncidentViewModel
+
+
+
+<form asp-controller="Home" asp-action="AddManual" method="post">
+
+
+
+    @if (TempData["SuccessMessage"] != null)
+
+    {
+
+        <div class="alert alert-success">@TempData["SuccessMessage"]</div>
+
+    }
+
+    @if (TempData["ErrorMessage"] != null)
+
+    {
+
+        <div class="alert alert-danger">@TempData["ErrorMessage"]</div>
+
+    }
+
+
+
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+
+
+    <div class="form-group mb-2">
+
+        <label asp-for="Incident_ID"></label>
+
+        <input asp-for="Incident_ID" class="form-control" />
+
+    </div>
+
+
+
+    <div class="form-group mb-2">
+
+        <label asp-for="Network_Element_Key"></label>
+
+        <input asp-for="Network_Element_Key" class="form-control" />
+
+    </div>
+
+
+
+    <div class="form-group mb-2">
+
+        <label asp-for="Cutting_Down_Problem_Type_Key"></label>
+
+        <input asp-for="Cutting_Down_Problem_Type_Key" class="form-control" />
+
+    </div>
+
+
+
+    <div class="form-group mb-2">
+
+        <label asp-for="ActualCreatetDate"></label>
+
+        <input asp-for="ActualCreatetDate" type="datetime-local" class="form-control" />
+
+    </div>
+
+
+
+    <div class="form-check mb-3">
+
+        <input asp-for="IsPlanned" class="form-check-input" />
+
+        <label asp-for="IsPlanned" class="form-check-label">هل الانقطاع مخطط مسبقاً؟</label>
+
+    </div>
+
+
+
+    <button type="submit" class="btn btn-primary">إضافة يدوية</button>
+
+</form>

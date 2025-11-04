@@ -1,0 +1,498 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{180C77F3-7388-4E69-BED9-8CAC2C6D9596}|CuttingPortalMVC\\CuttingPortalMVC.csproj|c:\\users\\ascom\\desktop\\wetask\\cuttingportalapi\\cuttingportalmvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{180C77F3-7388-4E69-BED9-8CAC2C6D9596}|CuttingPortalMVC\\CuttingPortalMVC.csproj|solutionrelative:cuttingportalmvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{180C77F3-7388-4E69-BED9-8CAC2C6D9596}|CuttingPortalMVC\\CuttingPortalMVC.csproj|c:\\users\\ascom\\desktop\\wetask\\cuttingportalapi\\cuttingportalmvc\\views\\home\\masterpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{180C77F3-7388-4E69-BED9-8CAC2C6D9596}|CuttingPortalMVC\\CuttingPortalMVC.csproj|solutionrelative:cuttingportalmvc\\views\\home\\masterpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{180C77F3-7388-4E69-BED9-8CAC2C6D9596}|CuttingPortalMVC\\CuttingPortalMVC.csproj|c:\\users\\ascom\\desktop\\wetask\\cuttingportalapi\\cuttingportalmvc\\views\\home\\ignoredincidents.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{180C77F3-7388-4E69-BED9-8CAC2C6D9596}|CuttingPortalMVC\\CuttingPortalMVC.csproj|solutionrelative:cuttingportalmvc\\views\\home\\ignoredincidents.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{180C77F3-7388-4E69-BED9-8CAC2C6D9596}|CuttingPortalMVC\\CuttingPortalMVC.csproj|c:\\users\\ascom\\desktop\\wetask\\cuttingportalapi\\cuttingportalmvc\\views\\home\\_addmanualform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{180C77F3-7388-4E69-BED9-8CAC2C6D9596}|CuttingPortalMVC\\CuttingPortalMVC.csproj|solutionrelative:cuttingportalmvc\\views\\home\\_addmanualform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{180C77F3-7388-4E69-BED9-8CAC2C6D9596}|CuttingPortalMVC\\CuttingPortalMVC.csproj|c:\\users\\ascom\\desktop\\wetask\\cuttingportalapi\\cuttingportalmvc\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{180C77F3-7388-4E69-BED9-8CAC2C6D9596}|CuttingPortalMVC\\CuttingPortalMVC.csproj|solutionrelative:cuttingportalmvc\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{180C77F3-7388-4E69-BED9-8CAC2C6D9596}|CuttingPortalMVC\\CuttingPortalMVC.csproj|c:\\users\\ascom\\desktop\\wetask\\cuttingportalapi\\cuttingportalmvc\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{180C77F3-7388-4E69-BED9-8CAC2C6D9596}|CuttingPortalMVC\\CuttingPortalMVC.csproj|solutionrelative:cuttingportalmvc\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{180C77F3-7388-4E69-BED9-8CAC2C6D9596}|CuttingPortalMVC\\CuttingPortalMVC.csproj|c:\\users\\ascom\\desktop\\wetask\\cuttingportalapi\\cuttingportalmvc\\models\\incidentsearchviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{180C77F3-7388-4E69-BED9-8CAC2C6D9596}|CuttingPortalMVC\\CuttingPortalMVC.csproj|solutionrelative:cuttingportalmvc\\models\\incidentsearchviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{180C77F3-7388-4E69-BED9-8CAC2C6D9596}|CuttingPortalMVC\\CuttingPortalMVC.csproj|c:\\users\\ascom\\desktop\\wetask\\cuttingportalapi\\cuttingportalmvc\\models\\incidentsearchresultviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{180C77F3-7388-4E69-BED9-8CAC2C6D9596}|CuttingPortalMVC\\CuttingPortalMVC.csproj|solutionrelative:cuttingportalmvc\\models\\incidentsearchresultviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{180C77F3-7388-4E69-BED9-8CAC2C6D9596}|CuttingPortalMVC\\CuttingPortalMVC.csproj|c:\\users\\ascom\\desktop\\wetask\\cuttingportalapi\\cuttingportalmvc\\models\\ignoredincidentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{180C77F3-7388-4E69-BED9-8CAC2C6D9596}|CuttingPortalMVC\\CuttingPortalMVC.csproj|solutionrelative:cuttingportalmvc\\models\\ignoredincidentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{180C77F3-7388-4E69-BED9-8CAC2C6D9596}|CuttingPortalMVC\\CuttingPortalMVC.csproj|c:\\users\\ascom\\desktop\\wetask\\cuttingportalapi\\cuttingportalmvc\\models\\addmanualincidentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{180C77F3-7388-4E69-BED9-8CAC2C6D9596}|CuttingPortalMVC\\CuttingPortalMVC.csproj|solutionrelative:cuttingportalmvc\\models\\addmanualincidentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{180C77F3-7388-4E69-BED9-8CAC2C6D9596}|CuttingPortalMVC\\CuttingPortalMVC.csproj|c:\\users\\ascom\\desktop\\wetask\\cuttingportalapi\\cuttingportalmvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{180C77F3-7388-4E69-BED9-8CAC2C6D9596}|CuttingPortalMVC\\CuttingPortalMVC.csproj|solutionrelative:cuttingportalmvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{180C77F3-7388-4E69-BED9-8CAC2C6D9596}|CuttingPortalMVC\\CuttingPortalMVC.csproj|c:\\users\\ascom\\desktop\\wetask\\cuttingportalapi\\cuttingportalmvc\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{180C77F3-7388-4E69-BED9-8CAC2C6D9596}|CuttingPortalMVC\\CuttingPortalMVC.csproj|solutionrelative:cuttingportalmvc\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|c:\\users\\ascom\\desktop\\wetask\\cuttingportalapi\\cuttingportalapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|solutionrelative:cuttingportalapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|c:\\users\\ascom\\desktop\\wetask\\cuttingportalapi\\cuttingportalapi\\services\\networkservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|solutionrelative:cuttingportalapi\\services\\networkservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|c:\\users\\ascom\\desktop\\wetask\\cuttingportalapi\\cuttingportalapi\\services\\incidentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|solutionrelative:cuttingportalapi\\services\\incidentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|c:\\users\\ascom\\desktop\\wetask\\cuttingportalapi\\cuttingportalapi\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|solutionrelative:cuttingportalapi\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|c:\\users\\ascom\\desktop\\wetask\\cuttingportalapi\\cuttingportalapi\\repositories\\networkrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|solutionrelative:cuttingportalapi\\repositories\\networkrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|c:\\users\\ascom\\desktop\\wetask\\cuttingportalapi\\cuttingportalapi\\repositories\\inetworkrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|solutionrelative:cuttingportalapi\\repositories\\inetworkrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|c:\\users\\ascom\\desktop\\wetask\\cuttingportalapi\\cuttingportalapi\\repositories\\incidentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|solutionrelative:cuttingportalapi\\repositories\\incidentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|c:\\users\\ascom\\desktop\\wetask\\cuttingportalapi\\cuttingportalapi\\repositories\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|solutionrelative:cuttingportalapi\\repositories\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|c:\\users\\ascom\\desktop\\wetask\\cuttingportalapi\\cuttingportalapi\\models\\networknode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|solutionrelative:cuttingportalapi\\models\\networknode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|c:\\users\\ascom\\desktop\\wetask\\cuttingportalapi\\cuttingportalapi\\models\\incidentsearchresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|solutionrelative:cuttingportalapi\\models\\incidentsearchresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|c:\\users\\ascom\\desktop\\wetask\\cuttingportalapi\\cuttingportalapi\\models\\incidentsearchrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|solutionrelative:cuttingportalapi\\models\\incidentsearchrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|c:\\users\\ascom\\desktop\\wetask\\cuttingportalapi\\cuttingportalapi\\controllers\\networkcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|solutionrelative:cuttingportalapi\\controllers\\networkcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|c:\\users\\ascom\\desktop\\wetask\\cuttingportalapi\\cuttingportalapi\\controllers\\incidentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|solutionrelative:cuttingportalapi\\controllers\\incidentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|c:\\users\\ascom\\desktop\\wetask\\cuttingportalapi\\cuttingportalapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A57582BE-8CA2-4DF5-B01D-6B7931B2455A}|CuttingPortalApi\\CuttingPortalApi.csproj|solutionrelative:cuttingportalapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IncidentSearchViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalMVC\\Models\\IncidentSearchViewModel.cs",
+              "RelativeDocumentMoniker": "CuttingPortalMVC\\Models\\IncidentSearchViewModel.cs",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalMVC\\Models\\IncidentSearchViewModel.cs",
+              "RelativeToolTip": "CuttingPortalMVC\\Models\\IncidentSearchViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T18:16:52.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalMVC\\Models\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "CuttingPortalMVC\\Models\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalMVC\\Models\\LoginViewModel.cs",
+              "RelativeToolTip": "CuttingPortalMVC\\Models\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T18:08:55.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalMVC\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "CuttingPortalMVC\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalMVC\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "CuttingPortalMVC\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T18:12:37.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_AddManualForm.cshtml",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalMVC\\Views\\Home\\_AddManualForm.cshtml",
+              "RelativeDocumentMoniker": "CuttingPortalMVC\\Views\\Home\\_AddManualForm.cshtml",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalMVC\\Views\\Home\\_AddManualForm.cshtml",
+              "RelativeToolTip": "CuttingPortalMVC\\Views\\Home\\_AddManualForm.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T18:26:10.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IgnoredIncidents.cshtml",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalMVC\\Views\\Home\\IgnoredIncidents.cshtml",
+              "RelativeDocumentMoniker": "CuttingPortalMVC\\Views\\Home\\IgnoredIncidents.cshtml",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalMVC\\Views\\Home\\IgnoredIncidents.cshtml",
+              "RelativeToolTip": "CuttingPortalMVC\\Views\\Home\\IgnoredIncidents.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T18:28:41.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MasterPage.cshtml",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalMVC\\Views\\Home\\MasterPage.cshtml",
+              "RelativeDocumentMoniker": "CuttingPortalMVC\\Views\\Home\\MasterPage.cshtml",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalMVC\\Views\\Home\\MasterPage.cshtml",
+              "RelativeToolTip": "CuttingPortalMVC\\Views\\Home\\MasterPage.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T18:18:50.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalMVC\\Program.cs",
+              "RelativeDocumentMoniker": "CuttingPortalMVC\\Program.cs",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalMVC\\Program.cs*",
+              "RelativeToolTip": "CuttingPortalMVC\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T18:05:54.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IncidentSearchResultViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalMVC\\Models\\IncidentSearchResultViewModel.cs",
+              "RelativeDocumentMoniker": "CuttingPortalMVC\\Models\\IncidentSearchResultViewModel.cs",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalMVC\\Models\\IncidentSearchResultViewModel.cs",
+              "RelativeToolTip": "CuttingPortalMVC\\Models\\IncidentSearchResultViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T18:15:31.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IgnoredIncidentViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalMVC\\Models\\IgnoredIncidentViewModel.cs",
+              "RelativeDocumentMoniker": "CuttingPortalMVC\\Models\\IgnoredIncidentViewModel.cs",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalMVC\\Models\\IgnoredIncidentViewModel.cs",
+              "RelativeToolTip": "CuttingPortalMVC\\Models\\IgnoredIncidentViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T18:27:27.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AddManualIncidentViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalMVC\\Models\\AddManualIncidentViewModel.cs",
+              "RelativeDocumentMoniker": "CuttingPortalMVC\\Models\\AddManualIncidentViewModel.cs",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalMVC\\Models\\AddManualIncidentViewModel.cs",
+              "RelativeToolTip": "CuttingPortalMVC\\Models\\AddManualIncidentViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T18:20:56.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalMVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CuttingPortalMVC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalMVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CuttingPortalMVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAowGMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T18:17:29.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalMVC\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "CuttingPortalMVC\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalMVC\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "CuttingPortalMVC\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T18:09:36.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Program.cs",
+              "RelativeDocumentMoniker": "CuttingPortalApi\\Program.cs",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Program.cs",
+              "RelativeToolTip": "CuttingPortalApi\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T19:12:53.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NetworkService.cs",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Services\\NetworkService.cs",
+              "RelativeDocumentMoniker": "CuttingPortalApi\\Services\\NetworkService.cs",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Services\\NetworkService.cs",
+              "RelativeToolTip": "CuttingPortalApi\\Services\\NetworkService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T21:29:12.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IncidentService.cs",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Services\\IncidentService.cs",
+              "RelativeDocumentMoniker": "CuttingPortalApi\\Services\\IncidentService.cs",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Services\\IncidentService.cs",
+              "RelativeToolTip": "CuttingPortalApi\\Services\\IncidentService.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAkwDIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T21:28:39.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "CuttingPortalApi\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Services\\AuthService.cs",
+              "RelativeToolTip": "CuttingPortalApi\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T21:28:00.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "NetworkRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Repositories\\NetworkRepository.cs",
+              "RelativeDocumentMoniker": "CuttingPortalApi\\Repositories\\NetworkRepository.cs",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Repositories\\NetworkRepository.cs",
+              "RelativeToolTip": "CuttingPortalApi\\Repositories\\NetworkRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T21:27:34.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "INetworkRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Repositories\\INetworkRepository.cs",
+              "RelativeDocumentMoniker": "CuttingPortalApi\\Repositories\\INetworkRepository.cs",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Repositories\\INetworkRepository.cs",
+              "RelativeToolTip": "CuttingPortalApi\\Repositories\\INetworkRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T21:27:27.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IncidentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Repositories\\IncidentRepository.cs",
+              "RelativeDocumentMoniker": "CuttingPortalApi\\Repositories\\IncidentRepository.cs",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Repositories\\IncidentRepository.cs",
+              "RelativeToolTip": "CuttingPortalApi\\Repositories\\IncidentRepository.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAowHoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T21:26:33.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AuthRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Repositories\\AuthRepository.cs",
+              "RelativeDocumentMoniker": "CuttingPortalApi\\Repositories\\AuthRepository.cs",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Repositories\\AuthRepository.cs",
+              "RelativeToolTip": "CuttingPortalApi\\Repositories\\AuthRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T21:26:08.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "NetworkNode.cs",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Models\\NetworkNode.cs",
+              "RelativeDocumentMoniker": "CuttingPortalApi\\Models\\NetworkNode.cs",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Models\\NetworkNode.cs",
+              "RelativeToolTip": "CuttingPortalApi\\Models\\NetworkNode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T21:25:53.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IncidentSearchResult.cs",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Models\\IncidentSearchResult.cs",
+              "RelativeDocumentMoniker": "CuttingPortalApi\\Models\\IncidentSearchResult.cs",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Models\\IncidentSearchResult.cs",
+              "RelativeToolTip": "CuttingPortalApi\\Models\\IncidentSearchResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T21:25:36.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IncidentSearchRequest.cs",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Models\\IncidentSearchRequest.cs",
+              "RelativeDocumentMoniker": "CuttingPortalApi\\Models\\IncidentSearchRequest.cs",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Models\\IncidentSearchRequest.cs",
+              "RelativeToolTip": "CuttingPortalApi\\Models\\IncidentSearchRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T21:25:23.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "NetworkController.cs",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Controllers\\NetworkController.cs",
+              "RelativeDocumentMoniker": "CuttingPortalApi\\Controllers\\NetworkController.cs",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Controllers\\NetworkController.cs",
+              "RelativeToolTip": "CuttingPortalApi\\Controllers\\NetworkController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T21:24:00.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IncidentsController.cs",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Controllers\\IncidentsController.cs",
+              "RelativeDocumentMoniker": "CuttingPortalApi\\Controllers\\IncidentsController.cs",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Controllers\\IncidentsController.cs",
+              "RelativeToolTip": "CuttingPortalApi\\Controllers\\IncidentsController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAAEgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T21:21:13.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "CuttingPortalApi\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\ascom\\Desktop\\WeTask\\CuttingPortalApi\\CuttingPortalApi\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "CuttingPortalApi\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T21:20:52.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2102332168:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
